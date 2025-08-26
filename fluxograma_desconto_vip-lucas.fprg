@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="fluxograma_desconto_vip-lucas"/>
+        <attribute name="authors" value="lucas.psantos97"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-08-26 04:26:34 "/>
+        <attribute name="created" value="bHVjYXMucHNhbnRvczk3O1NBTjA2NzQzODVXMTEtMTsyMDI1LTA4LTI2OyIwMjo1Njo0MyAiOzM1NDQ="/>
+        <attribute name="edited" value="bHVjYXMucHNhbnRvczk3O1NBTjA2NzQzODVXMTEtMTsyMDI1LTA4LTI2OyIwNDoyNjozNCAiOzE7MzY1MQ=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="pr, pf" type="Real" array="False" size=""/>
+            <declare name="user, vip" type="String" array="False" size=""/>
+            <output expression="&quot;escreva seu nome&quot;" newline="True"/>
+            <input variable="user"/>
+            <output expression="&quot;escreva o valor do protudo&quot;" newline="True"/>
+            <input variable="pr"/>
+            <output expression="&quot;e vip&quot;" newline="True"/>
+            <input variable="vip"/>
+            <if expression="vip == &quot;sim&quot;">
+                <then>
+                    <assign variable="pf" expression="pr-((10*pr)/100)"/>
+                    <output expression="&quot;o pre&#231;o do protudo e R$&quot;&amp;pr&amp;&quot; mas &quot;&amp;user&amp;&quot; pagara no final R$&quot;&amp;pf" newline="True"/>
+                </then>
+                <else>
+                    <output expression="user&amp;&quot; pagara no final R$&quot;&amp;pr" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
